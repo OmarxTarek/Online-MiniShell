@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unix Terminal Simulator - by 7OOT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="terminal-header">
+            <div class="header-buttons">
+                <span class="btn btn-close"></span>
+                <span class="btn btn-minimize"></span>
+                <span class="btn btn-maximize"></span>
+            </div>
+            <div class="header-title">Unix Terminal Simulator - by 7OOT</div>
+        </div>
+
+        <div class="terminal" id="terminal">
+            <div class="terminal-output" id="output"></div>
+            <div class="input-line">
+                <span class="prompt" id="prompt">MiniShell:~$</span>
+                <input type="text" id="commandInput" class="terminal-input" autofocus autocomplete="off"
+                    spellcheck="false">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
